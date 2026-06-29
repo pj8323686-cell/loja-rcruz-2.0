@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0077ff">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Rcruz">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>Rcruz Eletrônicos</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="panda/panda.css">
+</head>
+<body>
+  <div id="splash-rcruz" class="splash-rcruz splash-r-cruz">
+    <div class="splash-particles"><span></span><span></span><span></span><span></span></div>
+    <div class="splash-marca">
+      <div class="splash-icon-rc"><span>RC</span></div>
+      <div class="splash-wordmark" aria-label="Rcruz Eletrônicos">
+        <span class="splash-nome-completo">Rcruz Eletrônicos</span>
+      </div>
+    </div>
+    <p class="splash-frase">Tecnologia • Qualidade • Confiança</p>
+    <div class="splash-bar"><span></span></div>
+  </div>
+  <div class="tech-bg"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  <header class="topo">
+    <div class="container nav">
+      <a class="logo-animada" href="#inicio" aria-label="Rcruz Eletrônicos">
+        <span class="logo-raio"><b>RC</b></span>
+        <span class="logo-texto"><strong id="nome-loja">Rcruz Eletrônicos</strong></span>
+      </a>
+      <nav class="menu" aria-label="Menu principal">
+        <a href="#inicio">Início</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#contato">Contato</a>
+        <a id="link-instagram" href="https://www.instagram.com/rcruz.modas" target="_blank" class="instagram-btn">Instagram</a>
+        <button id="btn-area-cliente" class="cliente-top-btn conta-top-btn" onclick="abrirLoginCliente()" aria-label="Área do cliente">
+          <span class="conta-top-avatar" id="conta-top-avatar">👤</span>
+          <span class="conta-top-textos">
+            <strong id="conta-top-label">Entrar</strong>
+            <small id="conta-top-sub">Conta</small>
+          </span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="oferta-strip" id="ofertas">
+    <div class="container oferta-strip-inner">
+      <strong>⚡ Ofertas Rcruz</strong>
+      <span>Projetores, gamer e acessórios selecionados</span>
+      <a href="#produtos" onclick="filtrarCategoriaRapida('todos')">Ver ofertas</a>
+      <small id="contador-oferta">termina em 04:00:00</small>
+    </div>
+  </section>
+
+  <main>
+    <section id="inicio" class="hero hero-premium-v6">
+      <div class="container hero-v6-shell">
+        <div class="hero-v6-main">
+          <div class="hero-bg-grid"></div>
+          <div class="hero-orb orb-1"></div>
+          <div class="hero-orb orb-2"></div>
+          <div class="hero-light-line"></div>
+
+          <div class="hero-v6-content">
+            <h1 id="texto-home-titulo">RCRUZ ELETRÔNICOS</h1>
+            <p id="texto-home-subtitulo">Tecnologia, acessórios e ofertas com atendimento rápido pelo WhatsApp.</p>
+
+            <div class="hero-v6-actions hero-actions-clean">
+              <a href="#produtos" class="btn azul btn-v6-primary">Ver produtos</a>
+              <a id="btn-whats-hero" href="https://wa.me/5512981880220" target="_blank" class="btn verde btn-v6-whats">Falar no WhatsApp</a>
+            </div>
+          </div>
+
+          <div class="hero-v6-products" aria-label="Produtos em destaque">
+            <div class="produto-float produto-float-main">
+              <img src="imagens/projetor-1.png" alt="Projetor destaque">
+              <span>Projetores 4K</span>
+            </div>
+            <div class="produto-float produto-float-a">
+              <img src="imagens/mouse-1.png" alt="Mouse gamer">
+              <span>Gamer</span>
+            </div>
+            <div class="produto-float produto-float-b">
+              <img src="imagens/astronauta-1.png" alt="Astronauta musical">
+              <span>Presentes</span>
+            </div>
+            <div class="produto-float produto-float-c">
+              <img src="imagens/produto-1.jpg.png" alt="Kit gravação">
+              <span>Criadores</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-v6-side" aria-label="Painel Rcruz">
+          <div class="rbot-card panda-card-real">
+            <div class="panda-mascote-foto">
+              <img src="panda-rcruz-full.jpg" alt="Panda Rcruz mascote da loja">
+            </div>
+            <strong>Panda Rcruz</strong>
+            <small>mascote da loja</small>
+          </div>
+
+          <div class="side-title">
+            <span>⭐</span>
+            <div>
+              <strong>Loja Rcruz</strong>
+              <small>tecnologia com confiança</small>
+            </div>
+          </div>
+
+          <ul class="side-benefits">
+            <li><span>🛡️</span> Compra segura</li>
+            <li><span>📦</span> Produtos selecionados</li>
+            <li><span>💬</span> Atendimento via WhatsApp</li>
+            <li><span>⚡</span> Ofertas e novidades</li>
+          </ul>
+
+          <a class="btn verde hero-whats-card" href="https://wa.me/5512981880220" target="_blank">💬 Chamar a Rcruz</a>
+        </aside>
+      </div>
+
+      <div class="container categorias-home categorias-v6">
+        <a href="#produtos" onclick="filtrarCategoriaRapida('celulares')"><span>📱</span><strong>Celulares</strong><small>smartphones</small></a>
+        <a href="#produtos" onclick="filtrarCategoriaRapida('acessorios')"><span>🎧</span><strong>Áudio</strong><small>acessórios</small></a>
+        <a href="#produtos" onclick="filtrarCategoriaRapida('projetores')"><span>📽️</span><strong>Projetores</strong><small>cinema em casa</small></a>
+        <a href="#produtos" onclick="filtrarCategoriaRapida('gamer')"><span>🎮</span><strong>Gamer</strong><small>setup</small></a>
+        <a href="#produtos" onclick="filtrarCategoriaRapida('todos')"><span>🔥</span><strong>Ofertas</strong><small>novidades</small></a>
+      </div>
+    </section>
+
+    <section class="container porque-rcruz">
+      <article><span>🚚</span><strong>Entrega combinada</strong><small>Atendimento rápido para fechar seu pedido.</small></article>
+      <article><span>🔒</span><strong>Compra segura</strong><small>Produtos selecionados e suporte no WhatsApp.</small></article>
+      <article><span>⭐</span><strong>Vitrine premium</strong><small>Ofertas e novidades da Rcruz em destaque.</small></article>
+      <article><span>💬</span><strong>WhatsApp direto</strong><small>Compre sem complicação, falando com a loja.</small></article>
+    </section>
+
+    <section class="atalhos-mobile" aria-label="Categorias">
+      <button onclick="filtrarCategoriaRapida('todos')">Todos</button>
+      <button onclick="filtrarCategoriaRapida('projetores')">Projetores</button>
+      <button onclick="filtrarCategoriaRapida('gamer')">Gamer</button>
+      <button onclick="filtrarCategoriaRapida('acessorios')">Acessórios</button>
+      <button onclick="filtrarCategoriaRapida('decoracao')">Decoração</button>
+    </section>
+
+    <section id="produtos" class="produtos">
+      <div class="container">
+        <div class="secao-topo">
+          <div>
+            <h2 class="titulo-secao">Produtos</h2>
+            <p>Toque na imagem para abrir fotos, descrição e compra rápida.</p>
+          </div>
+        </div>
+        <div class="barra-filtros">
+          <input type="search" id="campo-busca" placeholder="Buscar produto..." oninput="filtrarProdutos()">
+          <select id="filtro-categoria" onchange="filtrarProdutos()">
+            <option value="todos">Todas as categorias</option>
+            <option value="acessorios">Acessórios</option>
+            <option value="projetores">Projetores</option>
+            <option value="gamer">Gamer</option>
+            <option value="decoracao">Decoração</option>
+          </select>
+        </div>
+        <div class="grid-produtos" id="grid-produtos"></div>
+      </div>
+    </section>
+
+    <section id="contato" class="contato">
+      <div class="container">
+        <h2 class="titulo-secao">Contato</h2>
+        <div class="box-contato">
+          <p><strong>WhatsApp:</strong> <a id="contato-whatsapp" href="https://wa.me/5512981880220" target="_blank">(12) 98188-0220</a></p>
+          <p><strong>Instagram:</strong> <a id="contato-instagram" href="https://www.instagram.com/rcruz.modas" target="_blank">@rcruz.modas</a></p>
+          <p><strong>Endereço:</strong> <span id="contato-endereco">Perequê-Mirim, Ubatuba - SP</span></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">Rcruz Eletrônicos — todos os direitos reservados.</footer>
+
+  <div id="modal-produto" class="modal-produto">
+    <div class="conteudo-produto">
+      <button class="fechar-produto" onclick="fecharProduto()">✕</button>
+      <div class="produto-layout">
+        <div class="galeria-lateral" id="galeria-produto"></div>
+        <div class="foto-area premium-produto-view" id="foto-area-produto">
+          <div class="spotlight-produto" aria-hidden="true"></div>
+          <button class="seta esquerda" onclick="imagemAnterior()">‹</button>
+          <img id="foto-produto" src="" alt="Foto do produto" onclick="abrirImagemTelaCheia()">
+          <button class="seta direita" onclick="proximaImagem()">›</button>
+          <div class="produto-360-ajuda" id="produto-360-ajuda">Arraste para girar o produto</div>
+          <button class="btn-fullscreen-produto" onclick="abrirImagemTelaCheia()" type="button">⛶ Tela cheia</button>
+        </div>
+        <div class="info-produto">
+          <h2 id="nome-produto"></h2>
+          <div id="badges-produto" class="badges-modal"></div>
+          <h3 id="preco-produto"></h3>
+          <div class="produto-premium-tabs">
+            <button id="tab-fotos" class="ativo" onclick="setProdutoModo('fotos')">📸 Fotos</button>
+            <button id="tab-360" onclick="setProdutoModo('360')">🔄 360°</button>
+            <button id="tab-video" onclick="setProdutoModo('video')">🎥 Vídeo</button>
+          </div>
+          <div class="produto-trust-row">
+            <span>⭐ 4.9</span>
+            <span>🛡️ Garantia</span>
+            <span>💬 WhatsApp</span>
+          </div>
+          <div class="descricao-box"><h4>Descrição</h4><p id="descricao-produto"></p></div>
+          <div id="video-produto-box"></div>
+          <div class="botoes-modal">
+            <button id="btn-add-modal" class="btn azul">Adicionar ao Carrinho</button>
+            <button id="btn-whatsapp-produto" class="btn verde">Comprar no WhatsApp</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="lightbox" class="lightbox" onclick="fecharImagemTelaCheia()"><img id="lightbox-img" src="" alt="Imagem ampliada"></div>
+
+  <button class="carrinho-flutuante" onclick="alternarCarrinho()">🛒 <span id="contador-carrinho">0</span></button>
+  <div class="overlay-carrinho" id="overlay-carrinho" onclick="fecharCarrinho()"></div>
+  <aside class="janela-carrinho" id="janela-carrinho">
+    <div class="topo-carrinho"><h3>Seu Carrinho</h3><button onclick="fecharCarrinho()">✕</button></div>
+    <ul id="lista-carrinho"></ul>
+    <div class="rodape-carrinho"><p>Total: <span id="total-carrinho">R$ 0,00</span></p><button class="btn limpar" onclick="limparCarrinho()">Limpar</button><button class="btn verde" onclick="finalizarPedido()">Finalizar no WhatsApp</button></div>
+  </aside>
+
+  <!-- IA Rcruz desativada: atendimento do cliente agora fica com o Panda Rcruz. -->
+
+  <nav class="menu-mobile">
+    <a href="#inicio">🏠<span>Início</span></a>
+    <a href="#ofertas">🔥<span>Ofertas</span></a>
+    <a href="#produtos">🔎<span>Produtos</span></a>
+    <button onclick="alternarCarrinho()">🛒<span>Carrinho</span></button>
+    <a id="mobile-whats" href="https://wa.me/5512981880220" target="_blank">💬<span>WhatsApp</span></a>
+    <button id="mobile-conta-btn" class="mobile-conta-btn" onclick="abrirLoginCliente()"><span class="mobile-conta-icone">👤</span><span id="mobile-conta-label">Conta</span></button>
+  </nav>
+
+
+  <div id="cliente-login-overlay" class="cliente-login-overlay">
+    <div class="cliente-login-card">
+      <div class="cliente-login-brand">
+        <span>RC</span>
+        <div>
+          <strong>Área do Cliente Rcruz</strong>
+          <small>Entre para salvar seu carrinho na nuvem.</small>
+        </div>
+      </div>
+
+      <div id="cliente-logado-box" class="cliente-logado-box" hidden>
+        <img id="cliente-foto-logado" class="cliente-foto-logado" src="assets/icons/icon-192.png" alt="Cliente Rcruz">
+        <p>Você está conectado como:</p>
+        <strong id="cliente-nome-logado">Cliente Rcruz</strong>
+        <small id="cliente-email-logado"></small>
+        <div class="cliente-login-actions">
+          <button class="btn azul" onclick="fecharLoginCliente()">Continuar na loja</button>
+          <button class="btn limpar" onclick="sairClienteRcruz()">Sair</button>
+        </div>
+      </div>
+
+      <div id="cliente-form-box" class="cliente-google-box">
+        <p class="cliente-login-texto">Entre com Google para salvar seu carrinho, favoritos e pedidos na nuvem.</p>
+        <p id="cliente-login-erro" class="cliente-login-erro"></p>
+        <button id="cliente-google-btn" class="cliente-google-btn" onclick="entrarGoogleRcruz()">
+          <span class="google-g">G</span>
+          <strong>Continuar com Google</strong>
+        </button>
+        <button class="cliente-login-skip" onclick="fecharLoginCliente()">Continuar como visitante</button>
+        <small class="cliente-login-info">Você não precisa criar senha. O Google faz o login com mais segurança.</small>
+      </div>
+    </div>
+  </div>
+
+  <div id="ios-install-box" class="ios-install-box">
+    <button onclick="fecharAvisoIOS()" class="ios-close">✕</button>
+    <strong>📱 Instalar Rcruz no iPhone</strong>
+    <p>No Safari, toque em <b>Compartilhar</b> e depois em <b>Adicionar à Tela de Início</b>.</p>
+  </div>
+
+  <div id="app-install-box" class="app-install-box" aria-live="polite">
+    <button onclick="fecharPainelApp()" class="app-install-close">✕</button>
+    <div class="app-install-head">
+      <span class="app-install-icon">RC</span>
+      <div>
+        <strong>Instalar Loja Rcruz</strong>
+        <small>Use como aplicativo no celular, notebook e PC.</small>
+      </div>
+    </div>
+
+    <div class="app-install-devices">
+      <span>💻 PC/Notebook</span>
+      <span>🤖 Android</span>
+      <span>🍎 iPhone/iPad</span>
+    </div>
+
+    <button id="app-install-action" class="btn azul" onclick="instalarAppUniversal()">📲 Instalar agora</button>
+    <button class="btn instalar" onclick="mostrarComoInstalarIOS()">Como instalar no iPhone</button>
+    <p id="app-install-status" class="app-install-status"></p>
+  </div>
+
+
+  <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js"></script>
+  <script src="firebase-config.js"></script>
+  <script src="produtos.js"></script>
+  <script src="script.js"></script>
+  <script src="panda/panda.js"></script>
+  <script src="cliente-cloud.js"></script>
+</body>
+</html>

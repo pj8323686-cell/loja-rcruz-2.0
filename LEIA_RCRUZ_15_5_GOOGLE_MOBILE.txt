@@ -1,0 +1,12 @@
+Rcruz 15.5 - Google Login corrigido no celular
+
+Mudança feita:
+- Celular usa signInWithRedirect.
+- Notebook/PC usa signInWithPopup.
+- Ao voltar do Google no celular, o site finaliza o login com getRedirectResult.
+- Sessão fica salva com persistência LOCAL.
+
+Importante:
+- Teste pelo link do GitHub Pages, não pelo arquivo C:/Users/.../index.html.
+- No Firebase > Authentication > Settings > Authorized domains, mantenha:
+  pj8323686-cell.github.io

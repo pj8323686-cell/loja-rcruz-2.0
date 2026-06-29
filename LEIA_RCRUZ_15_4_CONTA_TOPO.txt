@@ -1,0 +1,4 @@
+Rcruz 15.4
+- Botão Conta movido para o topo no celular, notebook e PC.
+- Quando o cliente entra com Google, aparece a foto do perfil.
+- No celular o botão fica redondo no topo para não ocupar espaço e o item Conta foi removido da barra inferior.

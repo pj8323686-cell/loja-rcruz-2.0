@@ -1,0 +1,12 @@
+Rcruz - Ajuste Panda
+
+Mudanças desta versão:
+- IA Rcruz do cliente desativada no site.
+- Panda Rcruz agora é o assistente principal para ajudar os clientes.
+- Panda reposicionado para não ficar colado no botão do carrinho.
+- Adicionado bloqueio extra via CSS para esconder qualquer botão/modal antigo da IA Rcruz.
+
+Ao subir no GitHub:
+1. Envie a pasta panda/ completa.
+2. Envie index.html, style.css e script.js atualizados.
+3. Use Ctrl + F5 para limpar cache.

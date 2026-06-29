@@ -1,0 +1,8 @@
+Rcruz 15.3 - Panda ajustado no celular
+
+Mudanças:
+- Panda ficou menor no mobile.
+- Panda foi movido para o canto direito, acima do menu inferior.
+- Balão automático do Panda foi ocultado no celular para não cobrir produtos.
+- Chat do Panda abre como painel compacto acima do menu inferior.
+- Ajuste feito em panda/panda.css no final do arquivo.

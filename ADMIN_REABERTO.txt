@@ -1,0 +1,6 @@
+Rcruz 12.6 - Admin Reaberto
+
+- Pasta admin/ recolocada no projeto.
+- Acesso pelo menu Admin ou pelo link: /admin/index.html
+- Admin sem Firebase/login por enquanto, usando localStorage como antes.
+- Produtos continuam sendo lidos do produtos.js e extras salvos localmente.

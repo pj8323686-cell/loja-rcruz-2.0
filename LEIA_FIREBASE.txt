@@ -1,0 +1,16 @@
+Rcruz 13.2 - Firebase configurado
+
+O arquivo firebase-config.js já está preenchido com o Firebase da loja-rcruz.
+
+Para funcionar no GitHub:
+1. Envie TODOS os arquivos desta pasta para a raiz do repositório r-cruz.
+2. No Firebase, confira:
+   - Authentication > Sign-in method > E-mail/Senha ativado.
+   - Authentication > Settings > Authorized domains: adicionar pj8323686-cell.github.io.
+   - Firestore Database criado.
+3. Depois de publicar, abra o site e use Ctrl + F5.
+
+Importante:
+- O e-mail de confirmação pode cair em Spam.
+- O cliente só entra depois de confirmar o Gmail.
+- O carrinho fica salvo no Firestore dentro da coleção clientes.

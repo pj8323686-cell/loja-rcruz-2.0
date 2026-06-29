@@ -1,0 +1,11 @@
+Rcruz 15.2 - Mobile mais liso + Panda e Conta ajustados
+
+Mudanças:
+- Panda foi movido para o lado esquerdo no celular para não ficar em cima do WhatsApp/menu inferior.
+- Chat do Panda ajustado no mobile.
+- Botão Conta do menu inferior ficou mais bonito e mostra a foto/nome do Google quando o cliente está logado.
+- Reduzi animações pesadas no celular para deixar a rolagem mais lisa.
+- Cache do PWA atualizado para forçar nova versão.
+
+Depois de subir no GitHub, use Ctrl + F5 no computador.
+No celular, se ainda aparecer a versão antiga, limpe o cache do navegador ou remova e instale o app novamente.

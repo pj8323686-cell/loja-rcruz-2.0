@@ -1,0 +1,6 @@
+Rcruz 11.6 - Panda Chat Profissional
+- Chat refeito para ficar compacto e alinhado.
+- Cabeçalho menor, mensagens com rolagem interna e campo fixo no rodapé.
+- Removido excesso de transparência que mostrava elementos da loja por trás.
+- Corrigida rolagem horizontal.
+- Botões rápidos ficaram em uma linha compacta.

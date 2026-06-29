@@ -1,0 +1,12 @@
+Rcruz 11.4 - Panda Chat Cliente
+
+Melhorias:
+- Chat do Panda conversa melhor com o cliente.
+- Respostas por intenção: celular, projetor, gamer, presente, entrega, pagamento, garantia e ofertas.
+- Sugestões automáticas de produtos quando identifica categoria ou orçamento.
+- Animação de digitação antes da resposta.
+- Botões rápidos reorganizados.
+- O Panda pergunta orçamento e ajuda a escolher produto.
+- O chat continua offline/local, sem depender de API.
+
+Para IA real igual ChatGPT, será necessário conectar OpenAI API no futuro.

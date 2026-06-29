@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Admin Rcruz Protegido</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="admin-bloqueado">
+  <div id="admin-login-overlay" class="admin-login-overlay">
+    <div class="admin-login-card senha-admin-card">
+      <div class="brand-admin login-brand"><span>RC</span><div><strong>Admin Rcruz</strong><small>Acesso exclusivo</small></div></div>
+      <p>Área restrita. Digite o usuário e a senha do administrador.</p>
+      <label>Usuário
+        <input id="admin-usuario" type="text" placeholder="Usuário do admin" autocomplete="username">
+      </label>
+      <label>Senha
+        <input id="admin-senha" type="password" placeholder="Senha do admin" autocomplete="current-password" onkeydown="if(event.key==='Enter')entrarAdminRcruz()">
+      </label>
+      <p id="admin-login-erro" class="admin-login-erro"></p>
+      <button type="button" class="senha-admin-btn" onclick="entrarAdminRcruz()">Entrar no Admin</button>
+      <a href="../index.html" class="admin-voltar">Voltar para a loja</a>
+    </div>
+  </div>
+      <p>Somente o Google autorizado consegue abrir o painel administrativo.</p>
+      <button type="button" class="google-admin-btn" onclick="entrarAdminGoogle()">
+        <span class="google-g">G</span>
+        Entrar com Google
+      </button>
+      <p id="admin-login-erro" class="admin-login-erro"></p>
+      <a href="../index.html" class="admin-voltar">Voltar para a loja</a>
+    </div>
+  </div>
+  <aside class="side">
+    <div class="brand-admin">
+      <span>RC</span>
+      <div>
+        <strong>Admin Rcruz</strong>
+        <small id="admin-user-label">Acesso protegido</small>
+      </div>
+    </div>
+    <button onclick="aba('dashboard')">🏠 Dashboard</button>
+    <button onclick="aba('produtos')">📦 Produtos</button>
+    <button onclick="aba('ia')">🤖 IA Rcruz</button>
+    <button onclick="aba('estatisticas')">📊 Estatísticas</button>
+    <button onclick="aba('config')">⚙️ Configurações</button>
+    <button onclick="aba('backup')">💾 Backup</button>
+    <a href="../index.html" target="_blank">Ver loja</a><button onclick="sairAdminRcruz()">🚪 Sair</button>
+  </aside>
+
+  <main>
+    <section id="dashboard" class="tab ativo">
+      <div class="top dashboard-top">
+        <div>
+          <h2>Dashboard</h2>
+          <p>Resumo simples da loja, sem poluir o painel.</p>
+        </div>
+        <button onclick="abrirPerguntaIA()">✨ Pergunte para a IA</button>
+      </div>
+
+      <div class="cards-dashboard">
+        <article><span>👥</span><strong id="dashVisitantes">0</strong><small>Visitantes registrados</small></article>
+        <article><span>👁️</span><strong id="dashAberturas">0</strong><small>Produtos visualizados</small></article>
+        <article><span>🛒</span><strong id="dashCarrinho">0</strong><small>Cliques no carrinho</small></article>
+        <article><span>💬</span><strong id="dashWhats">0</strong><small>Cliques no WhatsApp</small></article>
+      </div>
+
+      <div class="grid-dashboard">
+        <div class="card">
+          <div class="lista-topo"><h3>🔥 Produtos mais vistos</h3><button class="sec" onclick="aba('estatisticas')">Ver tudo</button></div>
+          <div id="dashMaisVistos"></div>
+        </div>
+        <div class="card ia-card-home">
+          <h3>🤖 IA Rcruz</h3>
+          <p>Digite como se estivesse falando comigo. A IA entende produto, promoção, pausa, destaque, descrição, WhatsApp, Instagram e estatísticas.</p>
+          <div class="ia-exemplos-mini">
+            <button onclick="comandoRapidoIA('Crie uma promoção para o projetor')">Promoção projetor</button>
+            <button onclick="comandoRapidoIA('Gerar descrição para um produto gamer')">Descrição gamer</button>
+            <button onclick="comandoRapidoIA('Destacar produto mais visto')">Destacar produto</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="produtos" class="tab">
+      <div class="top">
+        <div>
+          <h2>Produtos</h2>
+          <p>Adicionar, editar, pausar, destacar e excluir produtos.</p>
+        </div>
+        <button onclick="novoProduto()">+ Novo produto</button>
+      </div>
+
+      <form id="form" class="card hidden" onsubmit="salvarProduto(event)">
+        <h3 id="formTitulo">Novo produto</h3>
+        <input type="hidden" id="editId"><input type="hidden" id="originalId">
+        <div class="grid"><label>Nome<input id="nome" required></label><label>Ordem<input id="ordem" type="number"></label></div>
+        <div class="grid"><label>Preço atual<input id="preco" type="number" step="0.01" required></label><label>Preço antigo<input id="precoAntigo" type="number" step="0.01"></label></div>
+        <div class="grid"><label>Status<select id="status"><option value="ativo">Ativo</option><option value="pausado">Pausado</option><option value="esgotado">Esgotado</option><option value="promocao">Promoção</option></select></label><label>Categoria<select id="categoria"><option value="acessorios">Acessórios</option><option value="projetores">Projetores</option><option value="gamer">Gamer</option><option value="decoracao">Decoração</option><option value="celulares">Celulares</option></select></label></div>
+        <div class="grid"><label>Etiquetas<input id="etiquetas" placeholder="Oferta, Novo"></label><label>Vídeo<input id="video"></label></div>
+        <label class="check"><input id="destaque" type="checkbox"> Produto em destaque</label>
+        <label>Fotos do produto<input id="fotos" type="file" multiple accept="image/*" onchange="carregarFotos(event)"></label>
+        <div id="preview"></div>
+        <details><summary>Caminhos manuais</summary><label>Capa<input id="imagemCapa"></label><label>Imagens<textarea id="imagens"></textarea></label></details>
+        <label>Descrição<textarea id="descricao" required></textarea></label>
+        <div class="acoes"><button type="submit">Salvar produto</button><button type="button" class="sec" onclick="gerarIAForm()">Gerar descrição IA</button><button type="button" class="sec" onclick="fecharForm()">Cancelar</button></div>
+      </form>
+
+      <div class="card"><input id="busca" placeholder="Buscar produto..." oninput="listarProdutos()"><div id="lista"></div></div>
+    </section>
+
+    <section id="ia" class="tab ia-main">
+      <div class="top">
+        <div>
+          <h2>IA Rcruz Inteligente</h2>
+          <p>Controle a loja conversando. Ela sugere alterações e você confirma.</p>
+        </div>
+        <button class="sec" onclick="limparIAChat()">Limpar conversa</button>
+      </div>
+
+      <div class="ia-layout">
+        <div class="card ia-chat-card">
+          <div id="iaChat" class="ia-chat">
+            <div class="msg bot"><strong>IA Rcruz</strong><p>Olá! Escreva o que você quer fazer na loja. Ex: “coloque o projetor em promoção”, “crie descrição para mouse gamer” ou “mude a cor dos botões”.</p></div>
+          </div>
+          <div class="ia-input-row">
+            <input id="iaComando" placeholder="Digite um comando para a IA..." onkeydown="if(event.key==='Enter')executarComandoIA()">
+            <button onclick="executarComandoIA()">Enviar</button>
+          </div>
+        </div>
+
+        <div class="card ia-actions-panel">
+          <h3>Ações rápidas</h3>
+          <button onclick="comandoRapidoIA('Coloque o projetor em promoção com destaque e mova para o topo')">⚡ Promoção inteligente</button>
+          <button onclick="comandoRapidoIA('Crie descrição premium para o mouse gamer')">📝 Descrição premium</button>
+          <button onclick="comandoRapidoIA('Pause o produto astronauta')">⏸ Pausar produto</button>
+          <button onclick="comandoRapidoIA('Ative o produto astronauta')">▶ Reativar produto</button>
+          <button onclick="comandoRapidoIA('Me mostre os produtos mais fortes da loja')">📊 Produtos fortes</button>
+          <button onclick="comandoRapidoIA('Crie texto de WhatsApp para projetor')">💬 Texto WhatsApp</button>
+          <button onclick="comandoRapidoIA('Crie post para Instagram do kit de gravação')">📸 Post Instagram</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="estatisticas" class="tab">
+      <div class="top"><div><h2>Estatísticas</h2><p>Acessos e interações salvos neste navegador.</p></div><button class="sec" onclick="zerarEstatisticas()">Zerar estatísticas</button></div>
+      <div class="card"><div id="estatisticasLista"></div></div>
+    </section>
+
+    <section id="config" class="tab">
+      <h2>Configurações básicas</h2>
+      <div class="card">
+        <label>Nome da loja<input id="cfgNome"></label>
+        <label>WhatsApp<input id="cfgWhats"></label>
+        <label>Instagram<input id="cfgInsta"></label>
+        <label>Endereço<input id="cfgEnd"></label>
+        <button onclick="salvarConfigAdmin()">Salvar configurações</button>
+      </div>
+    </section>
+
+    <section id="backup" class="tab">
+      <h2>Backup</h2>
+      <div class="card backup-grid">
+        <div><h3>Produtos</h3><p>Exporte ou importe os produtos extras do painel.</p><button onclick="exportarProdutos()">Exportar produtos</button><label class="importar">Importar produtos<input type="file" accept="application/json" onchange="importarProdutos(event)"></label></div>
+        <div><h3>Configurações</h3><p>Salve ou restaure nome da loja, WhatsApp, Instagram e aparência.</p><button class="sec" onclick="exportarTudo()">Exportar tudo</button><label class="importar sec">Importar tudo<input type="file" accept="application/json" onchange="importarTudo(event)"></label></div>
+      </div>
+    </section>
+  </main>
+  <script src="admin-config.js"></script>
+  <script src="admin-guard.js"></script>
+  <script src="../produtos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

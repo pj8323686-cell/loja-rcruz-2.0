@@ -1,0 +1,27 @@
+Rcruz 15.0 - Admin protegido com Google
+
+O que mudou:
+- O Admin agora abre somente com Entrar com Google.
+- Não existe cadastro no Admin.
+- Não existe senha própria do Admin.
+- Apenas o Gmail/UID autorizado em admin/admin-config.js consegue acessar.
+
+Como configurar:
+1. No Firebase, vá em Authentication > Sign-in method > Google e deixe ativado.
+2. Em Authentication > Settings > Authorized domains, adicione:
+   pj8323686-cell.github.io
+3. Abra o arquivo:
+   admin/admin-config.js
+4. Troque:
+   COLOQUE_SEU_GMAIL_AQUI@gmail.com
+   pelo seu Gmail.
+
+Mais seguro:
+- Depois de testar, coloque também seu UID do Firebase no campo adminUids.
+- Para encontrar o UID:
+  Firebase > Authentication > Users > clique no seu usuário > User UID.
+
+Publicação:
+- Suba todos os arquivos no GitHub.
+- Acesse /admin/
+- Clique em Entrar com Google.

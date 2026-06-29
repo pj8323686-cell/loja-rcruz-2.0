@@ -1,0 +1,17 @@
+Rcruz 14.0 - Login com Google
+
+O que mudou:
+- Tela do cliente agora usa o botão "Continuar com Google".
+- Remove a obrigação de criar senha para cliente.
+- Carrinho continua sendo salvo no Firestore por cliente.
+- O perfil do cliente salva nome, e-mail e foto do Google.
+
+Configuração obrigatória no Firebase:
+1) Authentication > Sign-in method > Google > Ativar.
+2) Authentication > Settings > Authorized domains:
+   adicione pj8323686-cell.github.io
+3) Firestore Database > Criar banco de dados.
+4) Suba o projeto no GitHub Pages e teste pelo link https://pj8323686-cell.github.io/r-cruz/
+
+Observação:
+Abrir pelo arquivo C:/Users/.../index.html pode impedir o login Google.

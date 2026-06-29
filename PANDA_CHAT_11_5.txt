@@ -1,0 +1,9 @@
+Rcruz 11.5 - Panda Chat Alinhado
+
+Mudanças:
+- Chat do Panda com layout mais alinhado.
+- Área de mensagens com barra de rolagem interna.
+- Barra de rolagem personalizada azul Rcruz.
+- Botões rápidos em rolagem horizontal para não ocupar muito espaço.
+- Produtos sugeridos pelo Panda com rolagem própria quando tiver muitos itens.
+- Melhor uso no celular, sem estourar a tela.
